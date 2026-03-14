@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio" />
+  <title>My Portfolio </title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="logo"><strong>MyPortfolio</strong></div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="blob"></div>
+
+<section id="home" class="hero">
+  <div class="hero-text fade-in">
+    <h1 class="slide-text">Welcome to my portfolio</h1>
+    <h2>Mae ann Partulan Bscs2a</h2>
+  </div>
+</section>
+
+
+<section id="projects">
+  <h2 class="section-title fade-in">Projects</h2>
+
+  <div class="projects-grid">
+    <!-- OS Project -->
+    <div class="card glass fade-in">
+  <img src="os.jpg" alt="OS Project" class="project-img" data-images="os1.jpg,os2.jpg,os3.jpg">
+  <h3>OS Project</h3>
+  <p>Create ppt about Feasibility study on building a gaming PC setup.</p>
+  <button class="btn open-modal-btn" data-images="os1.jpg,os2.jpg,os3.jpg">View Images</button>
+</div>
+    
+    <!-- Embedded Project -->
+    <div class="card glass fade-in">
+      <img src="emb.jpg" alt="Embedded Project Screenshot" class="project-img">
+      <h3>Embedded Project</h3>
+      <p>This ss of embedded we/I try to connect the sensor of arduino in online.</p>
+      <button class="btn open-modal-btn" data-images="emb1.jpg,emb2.jpg,emb3.jpg">View Images</button>
+    </div>
+
+    <!-- OOP Project -->
+    <div class="card glass fade-in">
+      <img src="oop.jpg" alt="OOP Project Screenshot" class="project-img">
+      <h3>OOP Project</h3>
+      <p>I create ppt in mini project AI powered assistance of oop.</p>
+      <button class="btn open-modal-btn" data-images="oop1.jpg,oop2.jpg,oop3.jpg">View Images</button>
+    </div>
+
+    <!-- Intermediate Project -->
+    <div class="card glass fade-in">
+      <img src="int.jpg" alt="Intermediate Project Screenshot" class="project-img">
+      <h3>Intermediate Project</h3>
+      <p>For intermediate i code to find the num using python.</p>
+      <button class="btn open-modal-btn" data-images="int1.jpg,int2.jpg,int3.jpg">View Images</button>
+    </div>
+
+    <!-- Algorithm Project -->
+    <div class="card glass fade-in">
+      <img src="algo.jpg" alt="Algorithm Project Screenshot" class="project-img">
+      <h3>Algorithm Project</h3>
+      <p>This image that solve a soduko puzzle.</p>
+      <button class="btn open-modal-btn" data-images="algo1.jpg,algo2.jpg,algo3.jpg">View Images</button>
+    </div>
+  </div>
+</section>
+
+<!-- Modal for Images -->
+<!-- Modal -->
+<div id="imageModal" class="modal">
+  <span class="close">&times;</span>
+  <div class="modal-content">
+    <img id="modalImg" src="" alt="Project Image">
+    <div id="modalControls">
+      <button id="prevBtn">Prev</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </div>
+</div>
+
+<section class="about">
+  <div class="about-container">
+    <img src="ann.jpg" alt="About Me">
+    <div>
+      <h2>About Me</h2>
+      <p>Some info about you...</p>
+    </div>
+  </div>
+</section>
+
+    <div class="about-text">
+      <p>
+        Hi! I’m a lively person who loves singing, playing volleyball, and exploring delicious foods.
+        I enjoy expressing myself, staying active, and embracing life with creativity and fun.
+      </p>
+
+      <ul>
+        <li><strong>Hobbies:</strong> Singing, Volleyball, Food Exploration</li>
+        <li><strong>Personality:</strong> Energetic, Creative, Friendly</li>
+        <li><strong>Interests:</strong> Music, Sports, Culinary Adventures</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2 class="section-title fade-in">Contact Me</h2>
+
+  <div class="contact-container fade-in glass">
+    <p>Feel free to reach out to me through the following channels:</p>
+
+    <ul class="contact-info">
+      <li><strong>Email:</strong> <a href="mailto:youremail@example.com">partulanmaeann@gmail.com</a></li>
+      <li><strong>Phone:</strong> <a href="tel:+1234567890">09897889761</a></li>
+      <li><strong>facebook:</strong> <a href="https://linkedin.com/in/yourprofile" target="_blank">Mae ann Partulan</a></li>
+    
+    </ul>
+  </div>
+</section>
+<footer>
+  © 2026 Mae Ann.
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
